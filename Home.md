@@ -1,0 +1,34 @@
+- # Missing Stuff
+	- V1
+		- Responsive design
+		- Loading states/skeletons
+		- Limit reply depth?
+		- Load infinte depth on load?
+			- Load more comments button?
+		- Only one update per user per comment, remove upvote?
+		- hover/click for input & buttons
+			- Comment
+			- Reply
+			- upvote
+		- Placeholder/input text?
+			- Form validation?
+		- The order of the comments? it is last comment that is seen first?
+			- No example for the order of the replies?
+		- What happens when we click on reply?
+			- We open a input with reply button like at the top?
+		- Vanilla JS?
+			- https://caniuse.com/template
+		- Optimistic response?
+		- We cant see the number of upvote
+			- are upvotes used to sort the order of the comments?
+			- limit upvote per user per comment? per post?
+		- What happens if server is unavailable or does not acknowledge the request
+		- choose way to show relative time since comment
+			- https://github.com/tc39/proposal-intl-relative-time/issues/118#issuecomment-723134965
+	- V2
+		- Dont use one subscription per comment?
+		- Animation when a reply/comment is being added?
+			- Show button to tell that there are new replies?
+		- Show that a reply is being written under a comment in real time?
+		- Mismatch between relative time formats
+			- weeks vs hrs
